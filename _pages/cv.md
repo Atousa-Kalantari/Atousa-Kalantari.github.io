@@ -7,7 +7,7 @@ nav_order: 5
 ---
 
 <div class="text-center">
-  <a href="{{ '/assets/pdf/CV_AtousaKalantari.pdf' | relative_url }}"
+  <a href="{{ '/assets/pdf/AtousaKalantari_CV.pdf' | relative_url }}"
      target="_blank"
      class="btn btn-outline-primary btn-lg">
     <i class="fa-solid fa-file-pdf"></i>
